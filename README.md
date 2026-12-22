@@ -16,7 +16,7 @@
 
 # CatKits
 
-**A set of computer tools presented by Wing North Studio.**
+**A set of computer tools presented by Wing North Studio.**<br>
 **一套界面统一、开箱即用的 Windows 实用工具集。**
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D4?style=flat-square&logo=windows11&logoColor=white)](https://github.com/Wing-Smith/CatKits)
@@ -37,12 +37,12 @@
 <table width="100%">
   <tr>
     <th width="24%" align="center">工具 · Tool</th>
-    <th width="58%" align="left">功能简介 · What it does</th>
+    <th width="58%" align="left"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@93a9c9adfd7d51c5ee2b0362b959b5ccb15d4d77eb115b2cdd0fbf717798efc9/assets/spacer.png" width="560" height="1" alt=""></th>
     <th width="18%" align="center">下载与源码 · Links</th>
   </tr>
   <tr>
     <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/catlas.png" width="48" align="middle" alt="catlas.png"><br><b>Catlas · 猫图集</b><br><sub>v1.3.6</sub></td>
-    <td width="58%"><b>旗舰 · OSM 地图与地理数据工具 ⭐</b><br>输入地名或坐标范围，自动抓取路网、水域、绿地与建筑，导出 GeoJSON / Shapefile 并渲染成图。<br><sub>Flagship OSM tool — fetch geodata, export GeoJSON / Shapefile and render SVG / PNG maps.</sub></td>
+    <td width="58%"><b>旗舰 · OSM 地图与地理数据工具 ⭐</b><br>输入地名或坐标范围，自动抓取路网、水域、绿地与建筑，导出 GeoJSON / Shapefile 并渲染成图。<br><sub>Flagship OSM tool — GeoJSON / Shapefile export & SVG / PNG maps.</sub></td>
     <td align="center" width="18%">✅ 安装包可用<br><a href="https://github.com/Wing-Smith/Catlas/releases/latest">⬇️ Download</a><br><a href="https://github.com/Wing-Smith/Catlas">📂 Source</a></td>
   </tr>
   <tr>
@@ -52,7 +52,7 @@
   </tr>
   <tr>
     <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/catagorize.png" width="48" align="middle" alt="catagorize.png"><br><b>Catagorize</b><br><sub>v0.1.9</sub></td>
-    <td width="58%"><b>本地优先的文件夹整理工具</b><br>体检扫描、重复/垃圾检测与 Treemap 可视化；先预览后执行、一键撤销、绝不私删文件。<br><sub>Local-first folder organizer — preview first, undoable, never deletes files behind your back.</sub></td>
+    <td width="58%"><b>本地优先的文件夹整理工具</b><br>体检扫描、重复/垃圾检测与 Treemap 可视化；先预览后执行、一键撤销、绝不私删文件。<br><sub>Local-first organizer — preview first, undoable, never deletes files.</sub></td>
     <td align="center" width="18%">🧪 源码预览<br><a href="https://github.com/Wing-Smith/Catagorize">📂 Source</a><br><sub>Installer soon</sub></td>
   </tr>
 </table>
@@ -77,12 +77,12 @@
 <table width="100%">
   <tr>
     <th width="24%" align="center">工具 · Tool</th>
-    <th width="58%" align="left">功能简介 · What it does</th>
+    <th width="58%" align="left"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@93a9c9adfd7d51c5ee2b0362b959b5ccb15d4d77eb115b2cdd0fbf717798efc9/assets/spacer.png" width="560" height="1" alt=""></th>
     <th width="18%" align="center">状态 · Status</th>
   </tr>
   <tr>
     <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/catfolio.png" width="48" align="middle" alt="catfolio.png"><br><b>Catfolio</b><br><sub>v0.1.8 · 筹备中</sub></td>
-    <td width="58%"><b>Office 批量导出与转换工具</b><br>文档导出为 MP4、高 DPI PNG、PDF、SVG、EMF 与 LaTeX 公式，附 Excel / Word 批处理。<br><sub>Office batch export — MP4, PNG, PDF, SVG, EMF, LaTeX formulas and batch Office tasks.</sub></td>
+    <td width="58%"><b>Office 批量导出与转换工具</b><br>文档导出为 MP4、高 DPI PNG、PDF、SVG、EMF 与 LaTeX 公式，附 Excel / Word 批处理。<br><sub>Office batch export — MP4, PNG, PDF, SVG, EMF, LaTeX & Office tasks.</sub></td>
     <td align="center" width="18%">🚧 代码上传中<br><a href="https://github.com/Wing-Smith/Catfolio">📂 Repo</a></td>
   </tr>
   <tr>
@@ -120,7 +120,7 @@
 <table width="100%">
   <tr>
     <th width="24%" align="center">工具 · Tool</th>
-    <th width="58%" align="left">用途 · Purpose</th>
+    <th width="58%" align="left"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@93a9c9adfd7d51c5ee2b0362b959b5ccb15d4d77eb115b2cdd0fbf717798efc9/assets/spacer.png" width="560" height="1" alt=""></th>
     <th width="18%" align="center">状态 · Status</th>
   </tr>
   <tr>
