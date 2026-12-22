@@ -51,9 +51,9 @@
     <td align="center" width="18%">✅ 安装包可用<br><a href="https://github.com/Wing-Smith/Catchmark/releases">⬇️ Download</a><br><a href="https://github.com/Wing-Smith/Catchmark">📂 Source</a></td>
   </tr>
   <tr>
-    <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/catagorize.png" width="48" align="middle" alt="catagorize.png"><br><b>Catagorize</b><br><sub>v0.1.9</sub></td>
+    <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/catagorize.png" width="48" align="middle" alt="catagorize.png"><br><b>Catagorize</b><br><sub>v0.1.8</sub></td>
     <td width="58%"><b>本地优先的文件夹整理工具</b><br>体检扫描、重复/垃圾检测与 Treemap 可视化；先预览后执行、一键撤销、绝不私删文件。<br><sub>Local-first folder organizer — health scan, duplicates, treemap and tree export. Preview first, fully undoable, never deletes your files.</sub></td>
-    <td align="center" width="18%">🧪 源码预览<br><a href="https://github.com/Wing-Smith/Catagorize">📂 Source</a><br><sub>Installer soon</sub></td>
+    <td align="center" width="18%">✅ 安装包可用<br><a href="https://github.com/Wing-Smith/Catagorize/releases/latest">⬇️ Download</a><br><a href="https://github.com/Wing-Smith/Catagorize">📂 Source</a></td>
   </tr>
 </table>
 
