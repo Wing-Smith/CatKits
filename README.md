@@ -37,22 +37,22 @@
 <table width="100%">
   <tr>
     <th width="24%" align="center">工具 · Tool</th>
-    <th width="58%" align="left">功能简介 · What it does<img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@93a9c9adfd7d51c5ee2b0362b959b5ccb15d4d77eb115b2cdd0fbf717798efc9/assets/spacer.png" width="760" height="1" alt=""></th>
+    <th width="58%" align="left">功能简介 · What it does</th>
     <th width="18%" align="center">下载与源码 · Links</th>
   </tr>
   <tr>
     <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/catlas.png" width="48" align="middle" alt="catlas.png"><br><b>Catlas · 猫图集</b><br><sub>v1.3.6</sub></td>
-    <td width="58%"><b>旗舰 · OSM 地图与地理数据工具 ⭐</b><br>输入地名或坐标范围，自动抓取路网、水域、绿地与建筑，导出 GeoJSON / Shapefile 并渲染成图。<br><sub>Flagship OSM tool — GeoJSON / Shapefile export & SVG / PNG maps.</sub></td>
+    <td width="58%"><b>旗舰 · OSM 地图与地理数据工具 ⭐</b><br>输入地名或坐标范围，自动抓取路网、水域、绿地与建筑，导出 GeoJSON / Shapefile 并渲染成图。<br><sub>Flagship OSM mapping tool — fetch roads, water, greenery and buildings from OpenStreetMap, export to GeoJSON or Shapefile, and render SVG / PNG maps.</sub></td>
     <td align="center" width="18%">✅ 安装包可用<br><a href="https://github.com/Wing-Smith/Catlas/releases/latest">⬇️ Download</a><br><a href="https://github.com/Wing-Smith/Catlas">📂 Source</a></td>
   </tr>
   <tr>
     <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/catchmark.png" width="48" align="middle" alt="catchmark.png"><br><b>Catchmark</b><br><sub>v2.4.0</sub></td>
-    <td width="58%"><b>Python 性能基准测试套件（WN-PBR）</b><br>跑分引擎、结果查看器与结果解密器三合一，一站式完成本地基准测试与结果管理。<br><sub>Python performance benchmark suite — Benchmark, Result Viewer & Decryptor.</sub></td>
+    <td width="58%"><b>Python 性能基准测试套件（WN-PBR）</b><br>跑分引擎、结果查看器与结果解密器三合一，一站式完成本地基准测试与结果管理。<br><sub>Professional Python performance benchmark suite — one package with the Benchmark engine, Result Viewer and encrypted Result Decryptor utilities.</sub></td>
     <td align="center" width="18%">✅ 安装包可用<br><a href="https://github.com/Wing-Smith/Catchmark/releases">⬇️ Download</a><br><a href="https://github.com/Wing-Smith/Catchmark">📂 Source</a></td>
   </tr>
   <tr>
     <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/catagorize.png" width="48" align="middle" alt="catagorize.png"><br><b>Catagorize</b><br><sub>v0.1.9</sub></td>
-    <td width="58%"><b>本地优先的文件夹整理工具</b><br>体检扫描、重复/垃圾检测与 Treemap 可视化；先预览后执行、一键撤销、绝不私删文件。<br><sub>Local-first organizer — preview first, undoable, never deletes files.</sub></td>
+    <td width="58%"><b>本地优先的文件夹整理工具</b><br>体检扫描、重复/垃圾检测与 Treemap 可视化；先预览后执行、一键撤销、绝不私删文件。<br><sub>Local-first folder organizer — health scan, duplicates, treemap and tree export. Preview first, fully undoable, never deletes your files.</sub></td>
     <td align="center" width="18%">🧪 源码预览<br><a href="https://github.com/Wing-Smith/Catagorize">📂 Source</a><br><sub>Installer soon</sub></td>
   </tr>
 </table>
@@ -77,27 +77,27 @@
 <table width="100%">
   <tr>
     <th width="24%" align="center">工具 · Tool</th>
-    <th width="58%" align="left">功能简介 · What it does<img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@93a9c9adfd7d51c5ee2b0362b959b5ccb15d4d77eb115b2cdd0fbf717798efc9/assets/spacer.png" width="760" height="1" alt=""></th>
+    <th width="58%" align="left">功能简介 · What it does</th>
     <th width="18%" align="center">状态 · Status</th>
   </tr>
   <tr>
     <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/catfolio.png" width="48" align="middle" alt="catfolio.png"><br><b>Catfolio</b><br><sub>v0.1.8 · 筹备中</sub></td>
-    <td width="58%"><b>Office 批量导出与转换工具</b><br>文档导出为 MP4、高 DPI PNG、PDF、SVG、EMF 与 LaTeX 公式，附 Excel / Word 批处理。<br><sub>Office batch export — MP4, PNG, PDF, SVG, EMF, LaTeX & Office tasks.</sub></td>
+    <td width="58%"><b>Office 批量导出与转换工具</b><br>文档导出为 MP4、高 DPI PNG、PDF、SVG、EMF 与 LaTeX 公式，附 Excel / Word 批处理。<br><sub>Office batch export & conversion — turn documents into MP4 videos, high-DPI PNG sequences, print PDFs, SVG, EMF and LaTeX, plus Excel and Word batch jobs.</sub></td>
     <td align="center" width="18%">🚧 代码上传中<br><a href="https://github.com/Wing-Smith/Catfolio">📂 Repo</a></td>
   </tr>
   <tr>
     <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/cataink.png" width="48" align="middle" alt="cataink.png"><br><b>Cataink</b><br><sub>手写字体工坊</sub></td>
-    <td width="58%"><b>把亲手写的字编译成 TTF 字体</b><br>按格书写或拍照导入字形、校准字距后直接生成可安装字体，支持汉字大字符集与英中合并。<br><sub>Handwriting font maker — compile installable TTFs from grid writing or photos.</sub></td>
+    <td width="58%"><b>把亲手写的字编译成 TTF 字体</b><br>按格书写或拍照导入字形、校准字距后直接生成可安装字体，支持汉字大字符集与英中合并。<br><sub>Handwriting font workshop — write on a grid or import from photos, calibrate spacing and compile an installable TrueType font with Chinese support.</sub></td>
     <td align="center" width="18%">🛠️ 开发中<br><sub>待开源</sub></td>
   </tr>
   <tr>
     <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/catwark.png" width="48" align="middle" alt="catwark.png"><br><b>Catwark</b><br><sub>常驻托盘办公助手</sub></td>
-    <td width="58%"><b>文件解锁与效率工具箱</b><br>文件占用侦察解锁、极速并行哈希、剪贴板增强、保持常亮、专注训练与工作日志。<br><sub>Tray assistant — unlock locked files, fast hashing, clipboard tools and focus logs.</sub></td>
+    <td width="58%"><b>文件解锁与效率工具箱</b><br>文件占用侦察解锁、极速并行哈希、剪贴板增强、保持常亮、专注训练与工作日志。<br><sub>Tray-resident Windows office assistant — find and unlock locked files, compute fast hashes, manage clipboard, keep awake and track work logs.</sub></td>
     <td align="center" width="18%">🛠️ 开发中<br><sub>v0.1.0 · 待开源</sub></td>
   </tr>
   <tr>
     <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/caterrarium.png" width="48" align="middle" alt="caterrarium.png"><br><b>Caterrarium</b><br><sub>Python 环境管理器</sub></td>
-    <td width="58%"><b>多版本 Python 环境管家</b><br>环境探测、包清单对比、镜像回退同步、导入验证与官方 Python 运行集卸载清理。<br><sub>Manage multiple Windows Python runtimes — compare, sync, verify and uninstall.</sub></td>
+    <td width="58%"><b>多版本 Python 环境管家</b><br>环境探测、包清单对比、镜像回退同步、导入验证与官方 Python 运行集卸载清理。<br><sub>Multi-version Python environment manager for Windows — discover runtimes, compare package lists, sync mirrors, verify imports and uninstall cleanly.</sub></td>
     <td align="center" width="18%">🛠️ 开发中<br><sub>v0.1.0 · 待开源</sub></td>
   </tr>
 </table>
@@ -120,22 +120,22 @@
 <table width="100%">
   <tr>
     <th width="24%" align="center">工具 · Tool</th>
-    <th width="58%" align="left">用途 · Purpose<img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@93a9c9adfd7d51c5ee2b0362b959b5ccb15d4d77eb115b2cdd0fbf717798efc9/assets/spacer.png" width="760" height="1" alt=""></th>
+    <th width="58%" align="left">用途 · Purpose</th>
     <th width="18%" align="center">状态 · Status</th>
   </tr>
   <tr>
     <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/catopsys.png" width="40" align="middle" alt="catopsys.png"><br><b>Catopsys</b><br><sub>GUI 基座</sub></td>
-    <td width="58%"><b>CatKits 家族共享的界面底层</b><br>Fluent 组件、Mica 背景、深浅色主题与多语言规范（Build intuitive GUIs）。<br><sub>Shared GUI foundation — Fluent widgets, Mica and theming specs.</sub></td>
+    <td width="58%"><b>CatKits 家族共享的界面底层</b><br>Fluent 组件、Mica 背景、深浅色主题与多语言规范（Build intuitive GUIs）。<br><sub>Shared GUI foundation behind CatKits — Fluent widgets, Mica backdrop, dark/light palettes, single-instance safety and bilingual interface conventions.</sub></td>
     <td align="center" width="18%">📦 随项目分发<br><sub>GUI Base</sub></td>
   </tr>
   <tr>
     <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/catweld.png" width="40" align="middle" alt="catweld.png"><br><b>Catweld</b><br><sub>Nuitka 编译台</sub></td>
-    <td width="58%"><b>Nuitka 图形化编译前端</b><br>选项目、图形化配参数、实时查看编译进度与日志，免去手敲命令行。<br><sub>Visual Nuitka frontend with live build progress and logs.</sub></td>
+    <td width="58%"><b>Nuitka 图形化编译前端</b><br>选项目、图形化配参数、实时查看编译进度与日志，免去手敲命令行。<br><sub>Visual Nuitka compilation frontend — pick any Python project, configure build options graphically and monitor live compile progress and logs.</sub></td>
     <td align="center" width="18%">🔧 内部工具<br><sub>开发中</sub></td>
   </tr>
   <tr>
     <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/catsole.png" width="40" align="middle" alt="catsole.png"><br><b>Catsole</b><br><sub>项目管理器</sub></td>
-    <td width="58%"><b>Cat 系项目统一管理器</b><br>左侧一项目一页，开发启动、编译与仓库同步集中在一个窗口完成。<br><sub>Project hub — launch, build and sync repos per project page.</sub></td>
+    <td width="58%"><b>Cat 系项目统一管理器</b><br>左侧一项目一页，开发启动、编译与仓库同步集中在一个窗口完成。<br><sub>Unified project manager for Cat-series tools — one page per project to launch source builds, run Nuitka scripts, and sync with GitHub repositories.</sub></td>
     <td align="center" width="18%">🔧 内部工具<br><sub>开发中</sub></td>
   </tr>
 </table>
