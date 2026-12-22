@@ -64,7 +64,7 @@
 <div align="center">
   <img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@f9135d2ff5af4fb56e4be7d51616c51cce158b36dd164557387b13d97b87ad82/assets/screenshots/catfolio_overview.png" width="100%" alt="Catfolio Overview">
   <br>
-  <sub><b>Catfolio</b> · 概览页 / Overview（真实窗口 Mica 效果）</sub>
+  <sub><b>Catfolio</b> · Coming in Christmas 🎄（深浅色主题合成预览）</sub>
 </div>
 
 ---
@@ -82,7 +82,7 @@
   <tr>
     <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/catfolio.png" width="48" align="middle" alt="catfolio.png"><br><b>Catfolio</b><br><sub>v0.1.8 · 筹备中</sub></td>
     <td width="58%"><b>Office 批量导出与转换工具</b><br>文档导出为 MP4、高 DPI PNG、PDF、SVG、EMF 与 LaTeX 公式，附 Excel / Word 批处理。<br><sub>Office batch export & conversion — turn documents into MP4 videos, high-DPI PNG sequences, print PDFs, SVG, EMF and LaTeX, plus Excel and Word batch jobs.</sub></td>
-    <td align="center" width="18%">🚧 代码上传中<br><a href="https://github.com/Wing-Smith/Catfolio">📂 Repo</a></td>
+    <td align="center" width="18%">🎄 圣诞推出<br><sub>Coming in Christmas</sub><br><a href="https://github.com/Wing-Smith/Catfolio">📂 Repo</a></td>
   </tr>
   <tr>
     <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/cataink.png" width="48" align="middle" alt="cataink.png"><br><b>Cataink</b><br><sub>手写字体工坊</sub></td>
