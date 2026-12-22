@@ -39,17 +39,17 @@
 > 所有工具均本地运行、无需注册账号。点击 **Download** 获取 Windows 安装包，或进入子仓库查看源码与详细说明。
 > Everything runs locally with no account required. Grab a Windows installer via **Download**, or visit each repo for details.
 
-| Tool | What it does · 功能简介 | Version / 版本 | Links |
+| Tool | What it does · 功能简介 | 版本 | Links |
 | :--- | :--- | :--- | :--- |
-| <img src="./assets/icons/catlas.png" width="32" align="middle">&nbsp; **Catlas** | **OSM map & geodata tool.** Fetch roads, water, greenery and buildings from OpenStreetMap, export GeoJSON / GeoPackage / Shapefile and render clean SVG / PNG maps.<br>**OSM 地图与地理数据工具。** 输入地名或坐标范围，自动抓取路网、水域、绿地与建筑数据，清洗后导出 GeoJSON / Shapefile，并渲染成 SVG / PNG 地图。 | **v1.3.6**<br>✅ 安装包可用 | [⬇️ Download](https://github.com/Wing-Smith/Catlas/releases/latest)<br>[📂 Source](https://github.com/Wing-Smith/Catlas) |
-| <img src="./assets/icons/catchmark.png" width="32" align="middle">&nbsp; **Catchmark** | **Local benchmark suite (WN-PBR Benchmark Suite).** Three utilities in one package: Benchmark engine, Result Viewer and Decryptor.<br>**本地性能基准测试套件。** 一套包含跑分引擎、结果查看器与结果解密器的三合一基准测试工具。 | **2.4.0**<br>✅ 安装包可用 | [⬇️ Download](https://github.com/Wing-Smith/Catchmark/releases)<br>[📂 Source](https://github.com/Wing-Smith/Catchmark) |
-| <img src="./assets/icons/catagorize.png" width="32" align="middle">&nbsp; **Catagorize** | **Local-first folder organizer.** Health scan, duplicate & junk detection, treemap visualization and tree export. Preview first, fully undoable — never deletes files behind your back.<br>**本地优先的文件夹整理工具。** 体检扫描、重复与垃圾检测、Treemap 可视化与目录树导出。先预览后执行、一键撤销，绝不私自删你的文件。 | **v0.1.9**<br>🧪 源码预览 · 安装包待发布 | [📂 Source](https://github.com/Wing-Smith/Catagorize)<br>Installer coming soon |
+| <img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@cfa5a31b32c955405c64b17b8f113976e523958f4dabcc9f31c6c933c311f84f/assets/icons/catlas.png" width="32" align="middle">&nbsp; **Catlas** | **OSM map & geodata tool.** Fetch roads, water, greenery and buildings from OpenStreetMap, export GeoJSON / GeoPackage / Shapefile and render clean SVG / PNG maps.<br>**OSM 地图与地理数据工具。** 输入地名或坐标范围，自动抓取路网、水域、绿地与建筑数据，清洗后导出 GeoJSON / Shapefile，并渲染成 SVG / PNG 地图。 | **v1.3.6**<br>✅ 安装包可用 | [⬇️ Download](https://github.com/Wing-Smith/Catlas/releases/latest)<br>[📂 Source](https://github.com/Wing-Smith/Catlas) |
+| <img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@cfa5a31b32c955405c64b17b8f113976e523958f4dabcc9f31c6c933c311f84f/assets/icons/catchmark.png" width="32" align="middle">&nbsp; **Catchmark** | **Local benchmark suite (WN-PBR Benchmark Suite).** Three utilities in one package: Benchmark engine, Result Viewer and Decryptor.<br>**本地性能基准测试套件。** 一套包含跑分引擎、结果查看器与结果解密器的三合一基准测试工具。 | **2.4.0**<br>✅ 安装包可用 | [⬇️ Download](https://github.com/Wing-Smith/Catchmark/releases)<br>[📂 Source](https://github.com/Wing-Smith/Catchmark) |
+| <img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@cfa5a31b32c955405c64b17b8f113976e523958f4dabcc9f31c6c933c311f84f/assets/icons/catagorize.png" width="32" align="middle">&nbsp; **Catagorize** | **Local-first folder organizer.** Health scan, duplicate & junk detection, treemap visualization and tree export. Preview first, fully undoable — never deletes files behind your back.<br>**本地优先的文件夹整理工具。** 体检扫描、重复与垃圾检测、Treemap 可视化与目录树导出。先预览后执行、一键撤销，绝不私自删你的文件。 | **v0.1.9**<br>🧪 源码预览 · 安装包待发布 | [📂 Source](https://github.com/Wing-Smith/Catagorize)<br>Installer coming soon |
 
 ## Preview · 界面预览
 
 <div align="center">
-  <img src="./assets/screenshots/catfolio_overview_dark.jpg" width="49%" alt="Catfolio 概览页">
-  <img src="./assets/screenshots/cataink_home_dark.jpg" width="49%" alt="Cataink 主页">
+  <img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@cfa5a31b32c955405c64b17b8f113976e523958f4dabcc9f31c6c933c311f84f/assets/screenshots/catfolio_overview_dark.jpg" width="49%" alt="Catfolio 概览页">
+  <img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@cfa5a31b32c955405c64b17b8f113976e523958f4dabcc9f31c6c933c311f84f/assets/screenshots/cataink_home_dark.jpg" width="49%" alt="Cataink 主页">
   <br>
   <sub><b>Catfolio</b> · 深色主题概览 &nbsp;&nbsp;|&nbsp;&nbsp; <b>Cataink</b> · 深色主题主页（即将推出）</sub>
 </div>
@@ -60,10 +60,10 @@
 
 | Tool | What it does · 功能简介 | Status |
 | :--- | :--- | :--- |
-| <img src="./assets/icons/catfolio.png" width="32" align="middle">&nbsp; **Catfolio** | **Office batch export & conversion.** Turn presentations and documents into MP4 videos, high-DPI PNG sequences, print PDFs, SVGs, EMFs and LaTeX formulas — plus Excel and Word batch processing.<br>**Office 批量导出与转换。** 把 Office 文档导出为 MP4 视频、高 DPI PNG 序列、PDF、SVG、EMF，公式提取为 LaTeX，并提供 Excel 汇总/清洗与 Word 批处理。 | 🚧 仓库筹备中（[Repo](https://github.com/Wing-Smith/Catfolio)，代码上传中） |
-| <img src="./assets/icons/cataink.png" width="32" align="middle">&nbsp; **Cataink** | **Handwriting font workshop.** Write characters on a grid or import from photos, calibrate letter spacing, and compile an installable TTF font — with support for large Chinese character sets and CJK–Latin merging.<br>**手写字体工坊。** 按格子书写或从照片导入字形，校准字距后直接编译出可安装的 TTF 字体；支持大字符集汉字亲手书写与英中字体合并。 | 🛠️ In development · 待开源 |
-| <img src="./assets/icons/catwark.png" width="32" align="middle">&nbsp; **Catwark** | **Tray-resident Windows office assistant.** Find and unlock locked files, fast multi-hash calculation, clipboard tools, keep-awake, focus training and work logs — all light on interruption.<br>**常驻托盘的 Windows 办公助手。** 文件占用侦察与解锁、极速并行哈希计算、剪贴板增强、保持常亮、专注训练与工作日志，轻打扰不抢焦点。 | 🛠️ v0.1.0 · 待开源 |
-| <img src="./assets/icons/caterrarium.png" width="32" align="middle">&nbsp; **Caterrarium** | **Multi-version Python environment manager for Windows.** Discover Python installations, compare package lists, sync with mirror fallback, verify imports and cleanly uninstall old runtimes.<br>**Windows 多版本 Python 环境管家。** 环境探测、包清单对比、镜像回退同步、导入验证与官方 Python 运行集卸载清理。 | 🛠️ v0.1.0 · 待开源 |
+| <img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@cfa5a31b32c955405c64b17b8f113976e523958f4dabcc9f31c6c933c311f84f/assets/icons/catfolio.png" width="32" align="middle">&nbsp; **Catfolio** | **Office batch export & conversion.** Turn presentations and documents into MP4 videos, high-DPI PNG sequences, print PDFs, SVGs, EMFs and LaTeX formulas — plus Excel and Word batch processing.<br>**Office 批量导出与转换。** 把 Office 文档导出为 MP4 视频、高 DPI PNG 序列、PDF、SVG、EMF，公式提取为 LaTeX，并提供 Excel 汇总/清洗与 Word 批处理。 | 🚧 仓库筹备中（[Repo](https://github.com/Wing-Smith/Catfolio)，代码上传中） |
+| <img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@cfa5a31b32c955405c64b17b8f113976e523958f4dabcc9f31c6c933c311f84f/assets/icons/cataink.png" width="32" align="middle">&nbsp; **Cataink** | **Handwriting font workshop.** Write characters on a grid or import from photos, calibrate letter spacing, and compile an installable TTF font — with support for large Chinese character sets and CJK–Latin merging.<br>**手写字体工坊。** 按格子书写或从照片导入字形，校准字距后直接编译出可安装的 TTF 字体；支持大字符集汉字亲手书写与英中字体合并。 | 🛠️ In development · 待开源 |
+| <img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@cfa5a31b32c955405c64b17b8f113976e523958f4dabcc9f31c6c933c311f84f/assets/icons/catwark.png" width="32" align="middle">&nbsp; **Catwark** | **Tray-resident Windows office assistant.** Find and unlock locked files, fast multi-hash calculation, clipboard tools, keep-awake, focus training and work logs — all light on interruption.<br>**常驻托盘的 Windows 办公助手。** 文件占用侦察与解锁、极速并行哈希计算、剪贴板增强、保持常亮、专注训练与工作日志，轻打扰不抢焦点。 | 🛠️ v0.1.0 · 待开源 |
+| <img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@cfa5a31b32c955405c64b17b8f113976e523958f4dabcc9f31c6c933c311f84f/assets/icons/caterrarium.png" width="32" align="middle">&nbsp; **Caterrarium** | **Multi-version Python environment manager for Windows.** Discover Python installations, compare package lists, sync with mirror fallback, verify imports and cleanly uninstall old runtimes.<br>**Windows 多版本 Python 环境管家。** 环境探测、包清单对比、镜像回退同步、导入验证与官方 Python 运行集卸载清理。 | 🛠️ v0.1.0 · 待开源 |
 
 ## Why CatKits · 家族特色
 
@@ -80,8 +80,8 @@
 
 | Tool | Purpose · 用途 | Status |
 | :--- | :--- | :--- |
-| <img src="./assets/icons/catweld.png" width="32" align="middle">&nbsp; **Catweld** | GUI frontend for Nuitka compilation: pick a Python project, configure options visually and watch live build progress and logs.<br>Nuitka 图形编译台：选项目、图形化配参数、实时看编译进度与日志。 | 开发中 / 内部使用 |
-| <img src="./assets/icons/catsole.png" width="32" align="middle">&nbsp; **Catsole** | Unified project manager for Cat-series repositories: launch, build and sync each project from its own page.<br>Cat 系项目统一管理器：左侧一项目一页，开发启动、编译与仓库管理集中处理。 | 开发中 / 内部使用 |
+| <img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@cfa5a31b32c955405c64b17b8f113976e523958f4dabcc9f31c6c933c311f84f/assets/icons/catweld.png" width="32" align="middle">&nbsp; **Catweld** | GUI frontend for Nuitka compilation: pick a Python project, configure options visually and watch live build progress and logs.<br>Nuitka 图形编译台：选项目、图形化配参数、实时看编译进度与日志。 | 开发中 / 内部使用 |
+| <img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@cfa5a31b32c955405c64b17b8f113976e523958f4dabcc9f31c6c933c311f84f/assets/icons/catsole.png" width="32" align="middle">&nbsp; **Catsole** | Unified project manager for Cat-series repositories: launch, build and sync each project from its own page.<br>Cat 系项目统一管理器：左侧一项目一页，开发启动、编译与仓库管理集中处理。 | 开发中 / 内部使用 |
 
 ## Feedback · 反馈与建议
 
