@@ -61,12 +61,11 @@
 
 ## Preview · 界面预览
 
-<table width="100%">
-  <tr>
-    <td align="center" width="50%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@cfa5a31b32c955405c64b17b8f113976e523958f4dabcc9f31c6c933c311f84f/assets/screenshots/catfolio_overview_dark.jpg" width="100%" alt="catfolio_overview_dark.jpg"><br><sub><b>Catfolio</b> · 深色主题概览（即将推出）</sub></td>
-    <td align="center" width="50%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@cfa5a31b32c955405c64b17b8f113976e523958f4dabcc9f31c6c933c311f84f/assets/screenshots/cataink_home_dark.jpg" width="100%" alt="cataink_home_dark.jpg"><br><sub><b>Cataink</b> · 深色主题主页（即将推出）</sub></td>
-  </tr>
-</table>
+<div align="center">
+  <img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@f9135d2ff5af4fb56e4be7d51616c51cce158b36dd164557387b13d97b87ad82/assets/screenshots/catfolio_overview.png" width="100%" alt="Catfolio Overview">
+  <br>
+  <sub><b>Catfolio</b> · 概览页 / Overview（真实窗口 Mica 效果）</sub>
+</div>
 
 ---
 
