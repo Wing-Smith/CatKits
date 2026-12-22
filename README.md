@@ -37,7 +37,7 @@
 <table width="100%">
   <tr>
     <th width="24%" align="center">工具 · Tool</th>
-    <th width="58%" align="left"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@93a9c9adfd7d51c5ee2b0362b959b5ccb15d4d77eb115b2cdd0fbf717798efc9/assets/spacer.png" width="560" height="1" alt=""></th>
+    <th width="58%" align="left">功能简介 · What it does<img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@93a9c9adfd7d51c5ee2b0362b959b5ccb15d4d77eb115b2cdd0fbf717798efc9/assets/spacer.png" width="760" height="1" alt=""></th>
     <th width="18%" align="center">下载与源码 · Links</th>
   </tr>
   <tr>
@@ -77,7 +77,7 @@
 <table width="100%">
   <tr>
     <th width="24%" align="center">工具 · Tool</th>
-    <th width="58%" align="left"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@93a9c9adfd7d51c5ee2b0362b959b5ccb15d4d77eb115b2cdd0fbf717798efc9/assets/spacer.png" width="560" height="1" alt=""></th>
+    <th width="58%" align="left">功能简介 · What it does<img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@93a9c9adfd7d51c5ee2b0362b959b5ccb15d4d77eb115b2cdd0fbf717798efc9/assets/spacer.png" width="760" height="1" alt=""></th>
     <th width="18%" align="center">状态 · Status</th>
   </tr>
   <tr>
@@ -120,7 +120,7 @@
 <table width="100%">
   <tr>
     <th width="24%" align="center">工具 · Tool</th>
-    <th width="58%" align="left"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@93a9c9adfd7d51c5ee2b0362b959b5ccb15d4d77eb115b2cdd0fbf717798efc9/assets/spacer.png" width="560" height="1" alt=""></th>
+    <th width="58%" align="left">用途 · Purpose<img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@93a9c9adfd7d51c5ee2b0362b959b5ccb15d4d77eb115b2cdd0fbf717798efc9/assets/spacer.png" width="760" height="1" alt=""></th>
     <th width="18%" align="center">状态 · Status</th>
   </tr>
   <tr>
