@@ -88,17 +88,17 @@
   <tr>
     <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/cataink.png" width="48" align="middle" alt="cataink.png"><br><b>Cataink</b><br><sub>手写字体工坊</sub></td>
     <td width="58%"><b>把亲手写的字编译成 TTF 字体</b><br>按格书写或拍照导入字形、校准字距后直接生成可安装字体，支持汉字大字符集与英中合并。<br><sub>Handwriting font workshop — write on a grid or import from photos, calibrate spacing and compile an installable TrueType font with Chinese support.</sub></td>
-    <td align="center" width="18%">🛠️ 开发中<br><sub>待开源</sub></td>
+    <td align="center" width="18%">📅 2027 Q1 发布<br><sub>✅ 开发已完成</sub></td>
   </tr>
   <tr>
     <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/catwark.png" width="48" align="middle" alt="catwark.png"><br><b>Catwark</b><br><sub>常驻托盘办公助手</sub></td>
     <td width="58%"><b>文件解锁与效率工具箱</b><br>文件占用侦察解锁、极速并行哈希、剪贴板增强、保持常亮、专注训练与工作日志。<br><sub>Tray-resident Windows office assistant — find and unlock locked files, compute fast hashes, manage clipboard, keep awake and track work logs.</sub></td>
-    <td align="center" width="18%">🛠️ 开发中<br><sub>v0.1.0 · 待开源</sub></td>
+    <td align="center" width="18%">📅 2027 Q1 发布<br><sub>✅ 开发已完成</sub></td>
   </tr>
   <tr>
     <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/caterrarium.png" width="48" align="middle" alt="caterrarium.png"><br><b>Caterrarium</b><br><sub>Python 环境管理器</sub></td>
     <td width="58%"><b>多版本 Python 环境管家</b><br>环境探测、包清单对比、镜像回退同步、导入验证与官方 Python 运行集卸载清理。<br><sub>Multi-version Python environment manager for Windows — discover runtimes, compare package lists, sync mirrors, verify imports and uninstall cleanly.</sub></td>
-    <td align="center" width="18%">🛠️ 开发中<br><sub>v0.1.0 · 待开源</sub></td>
+    <td align="center" width="18%">📅 2027 Q1 发布<br><sub>✅ 开发已完成</sub></td>
   </tr>
 </table>
 
@@ -131,12 +131,12 @@
   <tr>
     <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/catweld.png" width="40" align="middle" alt="catweld.png"><br><b>Catweld</b><br><sub>Nuitka 编译台</sub></td>
     <td width="58%"><b>Nuitka 图形化编译前端</b><br>选项目、图形化配参数、实时查看编译进度与日志，免去手敲命令行。<br><sub>Visual Nuitka compilation frontend — pick any Python project, configure build options graphically and monitor live compile progress and logs.</sub></td>
-    <td align="center" width="18%">🔧 内部工具<br><sub>开发中</sub></td>
+    <td align="center" width="18%">🧪 测试开发中<br><sub>Internal testing</sub></td>
   </tr>
   <tr>
     <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/catsole.png" width="40" align="middle" alt="catsole.png"><br><b>Catsole</b><br><sub>项目管理器</sub></td>
     <td width="58%"><b>Cat 系项目统一管理器</b><br>左侧一项目一页，开发启动、编译与仓库同步集中在一个窗口完成。<br><sub>Unified project manager for Cat-series tools — one page per project to launch source builds, run Nuitka scripts, and sync with GitHub repositories.</sub></td>
-    <td align="center" width="18%">🔧 内部工具<br><sub>开发中</sub></td>
+    <td align="center" width="18%">🔒 暂无开源计划<br><sub>仅内部使用</sub></td>
   </tr>
 </table>
 
