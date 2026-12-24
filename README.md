@@ -3,9 +3,10 @@
 1. 图标全部在 ./assets/icons/（含官方 CatKits 红箱黑猫图标；Catchmark 使用 Catchmark/Image/Catchmark.png 官方源图）。
    README 中的图标地址指向包含这些图标的固定 commit 的 Gcore jsDelivr 链接（绕过国内网络对 raw.githubusercontent.com 的阻断）。
    以后更新图标文件时：先单独提交并推送 icons，再把 README 里 /gh/ 后的 commit 哈希改成新提交哈希。
-2. 线上状态备注（截至 2026-12-22）：
-   - Catfolio 仓库已建但代码尚未上传（正文已标注筹备中）；未建仓的项目正文不放链接。
-   - Catchmark 线上 Release 的安装包仍是 2.4.0、tag 名为 "Release"；推送新版 v2.4.4 安装包后可更新正文版本号。
+2. 线上状态备注（截至 2026-12-24）：
+   - Catfolio 代码与 v0.1.7 安装包已发布（Release v0.1.7 含 Catfolio-Setup-0.1.7.exe），已移入 Tools 表并挂 Download/Source。
+   - Catchmark 线上 Release 的安装包仍是 2.4.0、tag 名为 "Release"，故其 Download 链指向 /releases 列表页。
+   - Cataink / Catwark / Caterrarium 线上仍未建仓，继续留在 Coming Soon，不放链接。
    - 各子仓库目前未统一使用 MIT 等开源 LICENSE（部分有自定义 license 文件），故不写 Open Source 徽章。
    - About 描述与 Topics 已于 2026-12-22 通过 GitHub API 设置。
 -->
@@ -55,6 +56,11 @@
     <td width="58%"><b>本地优先的文件夹整理工具</b><br>体检扫描、重复/垃圾检测与 Treemap 可视化；先预览后执行、一键撤销、绝不私删文件。<br><sub>Local-first folder organizer — health scan, duplicates, treemap and tree export. Preview first, fully undoable, never deletes your files.</sub></td>
     <td align="center" width="18%">✅ 安装包可用<br><a href="https://github.com/Wing-Smith/Catagorize/releases/latest">⬇️ Download</a><br><a href="https://github.com/Wing-Smith/Catagorize">📂 Source</a></td>
   </tr>
+  <tr>
+    <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/catfolio.png" width="48" align="middle" alt="catfolio.png"><br><b>Catfolio</b><br><sub>v0.1.7</sub></td>
+    <td width="58%"><b>Office 批量导出与本地批处理工具箱</b><br>导出 MP4、高 DPI PNG、印刷 PDF、SVG、EMF 与 LaTeX 公式，附动画时间线读取与 Excel / Word 批处理。<br><sub>Office batch export &amp; local batch tools — MP4 video, high-DPI PNG, print PDF, Visio SVG, native EMF, LaTeX formulas, animation timelines, plus Excel / Word batch jobs.</sub></td>
+    <td align="center" width="18%">✅ 安装包可用<br><a href="https://github.com/Wing-Smith/Catfolio/releases/latest">⬇️ Download</a><br><a href="https://github.com/Wing-Smith/Catfolio">📂 Source</a></td>
+  </tr>
 </table>
 
 ---
@@ -64,7 +70,7 @@
 <div align="center">
   <img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@f9135d2ff5af4fb56e4be7d51616c51cce158b36dd164557387b13d97b87ad82/assets/screenshots/catfolio_overview.png" width="100%" alt="Catfolio Overview">
   <br>
-  <sub><b>Catfolio</b> · Coming in Christmas 🎄（深浅色主题合成预览）</sub>
+  <sub><b><a href="https://github.com/Wing-Smith/Catfolio">Catfolio</a></b> v0.1.7 · 已发布 🎄（深浅色主题合成预览）</sub>
 </div>
 
 ---
@@ -78,11 +84,6 @@
     <th width="24%" align="center">工具 · Tool</th>
     <th width="58%" align="left">功能简介 · What it does</th>
     <th width="18%" align="center">状态 · Status</th>
-  </tr>
-  <tr>
-    <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/catfolio.png" width="48" align="middle" alt="catfolio.png"><br><b>Catfolio</b><br><sub>v0.1.8 · 筹备中</sub></td>
-    <td width="58%"><b>Office 批量导出与转换工具</b><br>文档导出为 MP4、高 DPI PNG、PDF、SVG、EMF 与 LaTeX 公式，附 Excel / Word 批处理。<br><sub>Office batch export & conversion — turn documents into MP4 videos, high-DPI PNG sequences, print PDFs, SVG, EMF and LaTeX, plus Excel and Word batch jobs.</sub></td>
-    <td align="center" width="18%">🎄 圣诞推出<br><sub>Coming in Christmas</sub><br><a href="https://github.com/Wing-Smith/Catfolio">📂 Repo</a></td>
   </tr>
   <tr>
     <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/cataink.png" width="48" align="middle" alt="cataink.png"><br><b>Cataink</b><br><sub>手写字体工坊</sub></td>
