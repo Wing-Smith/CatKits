@@ -3,8 +3,8 @@
 1. 图标全部在 ./assets/icons/（含官方 CatKits 红箱黑猫图标；Catchmark 使用 Catchmark/Image/Catchmark.png 官方源图）。
    README 中的图标地址指向包含这些图标的固定 commit 的 Gcore jsDelivr 链接（绕过国内网络对 raw.githubusercontent.com 的阻断）。
    以后更新图标文件时：先单独提交并推送 icons，再把 README 里 /gh/ 后的 commit 哈希改成新提交哈希。
-2. 线上状态备注（截至 2026-12-24）：
-   - Catfolio 代码与 v0.1.7 安装包已发布（Release v0.1.7 含 Catfolio-Setup-0.1.7.exe），已移入 Tools 表并挂 Download/Source。
+2. 线上状态备注（截至 2026-12-25）：
+   - Catfolio 已发布 v0.2.1（Release v0.2.1 含 Catfolio-Setup-0.2.1.exe），Tools 表版本号跟随最新正式 Release。
    - Catchmark 线上 Release 的安装包仍是 2.4.0、tag 名为 "Release"，故其 Download 链指向 /releases 列表页。
    - Cataink / Catwark / Caterrarium 线上仍未建仓，继续留在 Coming Soon，不放链接。
    - 各子仓库目前未统一使用 MIT 等开源 LICENSE（部分有自定义 license 文件），故不写 Open Source 徽章。
@@ -57,7 +57,7 @@
     <td align="center" width="18%">✅ 安装包可用<br><a href="https://github.com/Wing-Smith/Catagorize/releases/latest">⬇️ Download</a><br><a href="https://github.com/Wing-Smith/Catagorize">📂 Source</a></td>
   </tr>
   <tr>
-    <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/catfolio.png" width="48" align="middle" alt="catfolio.png"><br><b>Catfolio</b><br><sub>v0.1.7</sub></td>
+    <td align="center" width="24%"><img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@40e36f7afee55a7eb84587346a81b80e0a79d5d5b63739590818dd4763f44caf/assets/icons/catfolio.png" width="48" align="middle" alt="catfolio.png"><br><b>Catfolio</b><br><sub>v0.2.1</sub></td>
     <td width="58%"><b>Office 批量导出与本地批处理工具箱</b><br>导出 MP4、高 DPI PNG、印刷 PDF、SVG、EMF 与 LaTeX 公式，附动画时间线读取与 Excel / Word 批处理。<br><sub>Office batch export &amp; local batch tools — MP4 video, high-DPI PNG, print PDF, Visio SVG, native EMF, LaTeX formulas, animation timelines, plus Excel / Word batch jobs.</sub></td>
     <td align="center" width="18%">✅ 安装包可用<br><a href="https://github.com/Wing-Smith/Catfolio/releases/latest">⬇️ Download</a><br><a href="https://github.com/Wing-Smith/Catfolio">📂 Source</a></td>
   </tr>
@@ -70,7 +70,7 @@
 <div align="center">
   <img src="https://gcore.jsdelivr.net/gh/Wing-Smith/CatKits@f9135d2ff5af4fb56e4be7d51616c51cce158b36dd164557387b13d97b87ad82/assets/screenshots/catfolio_overview.png" width="100%" alt="Catfolio Overview">
   <br>
-  <sub><b><a href="https://github.com/Wing-Smith/Catfolio">Catfolio</a></b> v0.1.7 · 已发布 🎄（深浅色主题合成预览）</sub>
+  <sub><b><a href="https://github.com/Wing-Smith/Catfolio">Catfolio</a></b>（深浅色主题合成预览）</sub>
 </div>
 
 ---
